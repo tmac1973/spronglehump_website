@@ -844,6 +844,12 @@ button:focus-visible {
   border: 1px solid rgba(214, 94, 179, 0.38);
 }
 
+.tile-badge-violet {
+  background: rgba(155, 112, 207, 0.2);
+  color: #d6bef7;
+  border: 1px solid rgba(155, 112, 207, 0.42);
+}
+
 .community-tile h3 {
   margin: 0 0 0.45rem;
   font-family: var(--font-display);
@@ -904,6 +910,12 @@ button:focus-visible {
   font-family: var(--font-mono);
   font-size: 0.8rem;
   color: var(--text-muted);
+}
+
+.footer-email:hover {
+  color: var(--text-primary);
+  text-decoration: underline;
+  text-underline-offset: 4px;
 }
 
 .footer-note {
